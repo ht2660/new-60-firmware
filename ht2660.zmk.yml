@@ -1,0 +1,7 @@
+file_format: "1"
+id: ht2660
+name: ht2660-60%
+type: shield
+features:
+  - keys: 63
+  - studio  # Remove this line if your keyboard will not support ZMK Studio

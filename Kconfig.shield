@@ -1,0 +1,2 @@
+config SHIELD_HT2660
+    def_bool $(shields_list_contains,ht2660)

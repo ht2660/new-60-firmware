@@ -1,0 +1,6 @@
+if SHIELD_HT2660
+
+config ZMK_KEYBOARD_NAME
+    default "ht2660-60%"
+
+endif # SHIELD_HT2660
